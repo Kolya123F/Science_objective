@@ -1,0 +1,106 @@
+\documentclass[12pt,a4paper]{article}
+
+% =========================
+% Язык и шрифты (LuaLaTeX)
+% =========================
+
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+
+\usepackage[english,russian]{babel}
+\usepackage{csquotes}
+
+% =========================
+% Математика
+% =========================
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{mathtools}
+
+% =========================
+% Графика и рисунки
+% =========================
+
+\usepackage{graphicx}
+\usepackage{float}
+
+\usepackage{tikz}
+\usetikzlibrary{
+	external,
+    patterns,
+    arrows.meta,
+    calc,
+    positioning
+}
+\tikzexternalize[
+    prefix=tikz-cache/,
+    system call={lualatex \tikzexternalcheckshellescape -halt-on-error -interaction=batchmode -jobname "\image" "\texsource"}
+]
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+\usepackage{subcaption}
+
+% =========================
+% Таблицы
+% =========================
+
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+
+% =========================
+% Оформление страницы
+% =========================
+
+\usepackage[
+    left=2.5cm,
+    right=2.5cm,
+    top=2cm,
+    bottom=2cm
+]{geometry}
+
+\usepackage{setspace}
+\onehalfspacing
+
+\usepackage{indentfirst}
+
+% =========================
+% Качество текста
+% =========================
+
+\usepackage{microtype}
+
+% =========================
+% Ссылки
+% =========================
+
+\usepackage[
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    urlcolor=blue
+]{hyperref}
+
+% =========================
+% Дополнительно
+% =========================
+
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+\includeonly{chapters/chapter7}
+
+\begin{document}
+
+\include{chapters/chapter1}
+\include{chapters/chapter2}
+\include{chapters/chapter3}
+\include{chapters/chapter4}
+\include{chapters/chapter5}
+\include{chapters/chapter6}
+\include{chapters/chapter7}
+
+\end{document}

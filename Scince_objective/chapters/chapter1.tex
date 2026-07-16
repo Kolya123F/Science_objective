@@ -1,0 +1,60 @@
+\section{Отражение и преломление плоской волны}
+	
+	\begin{center}
+		\begin{tikzpicture}[
+			>=Stealth,
+			axis/.style={thick},
+			vec/.style={->,thick},
+			Evec/.style={->,thick,green!60!black},
+			Hvec/.style={->,thick,blue},
+			Rvec/.style={->,thick,black},
+			point/.style={draw=blue,thick}]
+			
+			%------------------------------------------------
+			% Axes
+			%------------------------------------------------
+			
+			\draw[axis,->] (-3,0) -- (3,0) node[right] {$x$};
+			\draw[axis,->] (0,4) -- (0,-4) node[right] {$z$};
+			
+			% interface / diagonals
+			\draw[dashed] (-3,3) -- (0,0);
+			\draw[dashed] (0,0) -- (3,3);
+			\draw[dashed, gray] (0, 0) -- (1, -4);
+			
+			\draw[->, thick, >=stealth] (-2, 2) -- (-1,1)
+			node[midway, above, black] {$\vec{k}$};
+			
+			\draw[->, thick, >=stealth] (1, 1) -- (2, 2)
+			node[midway, above, black] {$\vec{k}^ {'}$};
+			
+			\draw[->, thick, >=stealth] (0.34, -1.37) -- (0.68, -2.74)
+			node[midway, above, right = 0.1pt, black] {$\vec{k} ^ {''}$};
+			
+			\draw (0.5,0.5) arc (45:90:0.707);
+			\node at (0.4, 0.9) {$\theta ^ {'}$}; 
+			
+			\draw (-0.5,0.5) arc (135:90:0.707);
+			\node at (-0.4, 0.9) {$\theta$};
+			
+			\draw (0.25, -1) arc (-75.9637:-90:1.0307);
+			\node at (-0.3, -0.9) {$\theta ^ {''}$};
+			
+			\node[circle, draw, inner sep=1pt, minimum size=5mm] at (2.5,0.5) {1};
+			\node[circle, draw, inner sep=1pt, minimum size=5mm] at (2.5, -0.5) {2};
+			
+		\end{tikzpicture}
+	\end{center}
+	
+	Пусть на плоскую границу диэлектриков падает плоская монохроматическая волна под некоторым углом $\theta$:
+	
+	\[\vec{E} = \vec{E_0}\exp{\left[i(\vec{k}\vec{r} - \omega t)\right]} \text{, } 
+	\vec{H} = \vec{H_0}\exp{\left[i(\vec{k}\vec{r} - \omega t)\right]} \]
+	Из граничных условий:
+	
+	\[(E_1)_t = (E_2)_t \text{, } (H_1)_t = (H_2)_t\]
+	получим, что должны выполняться следующие соотношения:
+	\[\omega = \omega ' = \omega ''\]
+	\[\theta = \theta ' \text{, } n_1\sin{\theta} = n_2\sin{\theta''}\]
+	Для немагнитных сред $\mu = 1$: 
+	\[n = \sqrt{\varepsilon}\]

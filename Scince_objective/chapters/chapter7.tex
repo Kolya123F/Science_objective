@@ -1,0 +1,82 @@
+\subsection{Задача в круговом базисе}
+
+В нашей исходной задаче мы находили коэффициенты $r^*$ и $t^*$, связывающие падающую, отраженную и преломленную волны.
+В линейном базисе $p, s$ на языке матриц это можно описывать следующим образом
+
+\[
+\begin{pmatrix}
+	E_{p,r} \\
+	E_{s,r}
+\end{pmatrix}
+=
+R_{lin}
+\begin{pmatrix}
+	E_{p,in} \\
+	E_{s,in}
+\end{pmatrix}
+=
+\begin{pmatrix}
+	r_p^* & 0 \\
+	0 & r_s^* 
+\end{pmatrix}
+\begin{pmatrix}
+	E_{p,in} \\
+	E_{s,in}
+\end{pmatrix},
+\]
+
+\[
+\begin{pmatrix}
+	E_{p,t} \\
+	E_{s,t}
+\end{pmatrix}
+=
+T_{lin}
+\begin{pmatrix}
+	E_{p,in} \\
+	E_{s,in}
+\end{pmatrix}
+=
+\begin{pmatrix}
+	t_p^* & 0 \\
+	0 & t_s^* 
+\end{pmatrix}
+\begin{pmatrix}
+	E_{p,in} \\
+	E_{s,in}
+\end{pmatrix}
+\]
+
+Перейдем теперь в круговой базис, матрица преобразуется соответствующим образом:
+
+\[
+R_{circ} = C^{-1}R_{lin}C
+=
+\begin{pmatrix}
+	\dfrac{r^*_p+r^*_s}{2} & \dfrac{r^*_p-r^*_s}{2} \\
+	\dfrac{r^*_p-r^*_s}{2} & \dfrac{r^*_p+r^*_s}{2} 
+\end{pmatrix}
+\]
+
+\[
+T_{circ} = C^{-1}T_{lin}C
+=
+\begin{pmatrix}
+	\dfrac{t^*_p+t^*_s}{2} & \dfrac{t^*_p-t^*_s}{2} \\
+	\dfrac{t^*_p-t^*_s}{2} & \dfrac{t^*_p+t^*_s}{2} 
+\end{pmatrix}
+\]
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/R_circ.png}
+	\caption{Коэффициенты матрицы $R_{circ}$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/T_circ.png}
+	\caption{Коэффициенты матрицы $T_{circ}$}
+\end{figure}
+
+\end{document}
