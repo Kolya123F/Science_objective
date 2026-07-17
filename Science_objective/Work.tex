@@ -34,10 +34,10 @@
     calc,
     positioning
 }
-\tikzexternalize[
-    prefix=tikz-cache/,
-    system call={lualatex \tikzexternalcheckshellescape -halt-on-error -interaction=batchmode -jobname "\image" "\texsource"}
-]
+%\tikzexternalize[
+    %prefix=tikz-cache/,
+    %system call={lualatex \tikzexternalcheckshellescape -halt-on-error -interaction=batchmode -jobname "\image" "\texsource"}
+%]
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
 
@@ -91,7 +91,9 @@
 \usepackage{enumitem}
 \usepackage{xcolor}
 
-\includeonly{chapters/chapter7}
+\usepackage[justification=centering]{caption}
+
+%\includeonly{chapters/chapter6.tex, chapters/chapter7.tex}
 
 \begin{document}
 
