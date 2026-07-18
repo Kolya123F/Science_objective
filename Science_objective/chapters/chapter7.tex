@@ -47,8 +47,14 @@ T_{lin}
 \begin{pmatrix}
 	E_{p,in} \\
 	E_{s,in}
-\end{pmatrix}
+\end{pmatrix}, где
 \]
+
+\[r^* = \dfrac{R}{E_0} = r\dfrac{1 -\exp{(2iknd\cos{\varphi})}}{1 - r^2\exp{(2iknd\cos{\varphi})}} \]
+\[t^*=\dfrac{T}{E_0} = \dfrac{(1-r^2)\exp{[ikd \cos{\varphi}(n-1)]}}{1-r^2\exp{(2iknd\cos{\varphi})}}\]
+
+Коэффициент $r$ находится по формулам Френеля для $p-$ и $s-$поляризаций. Угол $\varphi$ - угол преломления при прохождении
+волны через диэлектрическую пластину
 
 Перейдем теперь в круговой базис, матрица преобразуется соответствующим образом:
 
@@ -82,14 +88,87 @@ T_{circ} = C^{-1}T_{lin}C
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/R_circ.png}
-	\caption{Коэффициенты матрицы $R_{circ}$}
+	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_1.png}
+	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 1$}
 \end{figure}
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/T_circ.png}
-	\caption{Коэффициенты матрицы $T_{circ}$}
+	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_10.png}
+	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 10$}
 \end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_100.png}
+	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 100$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_1000.png}
+	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 1000$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_0.1.png}
+	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 0.1$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_0.01.png}
+	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 0.01$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_0.001.png}
+	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 0.001$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_1.png}
+	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 1$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_10.png}
+	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 10$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_100.png}
+	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 100$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_1000.png}
+	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 1000$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_0.1.png}
+	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 0.1$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_0.01.png}
+	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 0.01$}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_0.001.png}
+	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 0.001$}
+\end{figure}
+
 
 \end{document}
