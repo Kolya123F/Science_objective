@@ -67,8 +67,8 @@ R_{circ} = C^{-1}R_{lin}C
 \end{pmatrix}
 =
 \begin{pmatrix}
-	R_{circ}^1 & R_{circ}^2 \\
-	R_{circ}^2 & R_{circ}^1 
+	r_{RR} & r_{LR} \\
+	r_{RL} & r_{RR} 
 \end{pmatrix}
 \]
 
@@ -81,94 +81,23 @@ T_{circ} = C^{-1}T_{lin}C
 \end{pmatrix}
 =
 \begin{pmatrix}
-	T_{circ}^1 & T_{circ}^2 \\
-	T_{circ}^2 & T_{circ}^1 
+	t_{RR} & t_{LR} \\
+	t_{RL} & t_{RR} 
 \end{pmatrix}
 \]
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_1.png}
-	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 1$}
+	\includegraphics[width=1\linewidth]{pictures/circ.png}
+	\caption{Коэффициенты матрицы отражения и прохождения}
 \end{figure}
 
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_10.png}
-	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 10$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_100.png}
-	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 100$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_1000.png}
-	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 1000$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_0.1.png}
-	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 0.1$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_0.01.png}
-	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 0.01$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/R_circ_rad_0.001.png}
-	\caption{Коэффициенты матрицы $R_{circ}$ при $\dfrac{\omega d}{c} = 0.001$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_1.png}
-	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 1$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_10.png}
-	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 10$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_100.png}
-	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 100$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_1000.png}
-	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 1000$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_0.1.png}
-	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 0.1$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_0.01.png}
-	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 0.01$}
-\end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.8\linewidth]{pictures/T_circ_rad_0.001.png}
-	\caption{Коэффициенты матрицы $T_{circ}$ при $\dfrac{\omega d}{c} = 0.001$}
-\end{figure}
-
+\subsection{Рассуждения про хиральность}
+Посмотрим на графики зависимости квадрата модуля элементов матрицы отражения $R_{circ}$ и матрицы прохождения $T_{circ}$. 
+Видим, что диагональные элементы $r_{RR} = r_{LL}$ матрицы отражения при малых углах 
+ничтожны малы по сравнению с внедиагольнаными элементами $r_{RL} =  r_{LR}$; при этом у матрицы $T_{circ}$ наблюдается обратная ситуация:
+при малых углах диагональные элементы $t_{RR} = t_{LL}$ много больше внедиагональых $t_{RL} = t_{LR}$.
+Это показывает, что падающая нормально (или почти нормально) волна при отражении меняет свою поляризацию, в то время как при прохождении
+поляризация остается преждней. Таким образом разная структура матриц $R_{circ}$ и $T_{circ}$ приводит к смешиванию поляризаций. 
 
 \end{document}
