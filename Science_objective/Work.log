@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.7.15)  11 AUG 2026 22:43
+This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.7.15)  14 AUG 2026 14:09
  system commands enabled.
  file:line:error style messages enabled.
 **c:/Users/1/Desktop/Science/Science_objective/Science_objective/Work
@@ -1525,7 +1525,13 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 
 
 
-]) [17]
+]
+<pictures/Circ_pol.jpg, id=148, 498.1812pt x 635.0124pt>
+File: pictures/Circ_pol.jpg Graphic file (type jpg)
+<use pictures/Circ_pol.jpg>
+Package luatex.def Info: pictures/Circ_pol.jpg  used on input line 107.
+(luatex.def)             Requested size: 227.62206pt x 290.14227pt.
+) [17<./pictures/Circ_pol.jpg>]
 \openout2 = chapters/chapter7.aux
  (./chapters/chapter7.tex
 Missing character: There is no г (U+0433) in font cmmi12!
@@ -1533,7 +1539,7 @@ Missing character: There is no г (U+0433) in font cmmi12!
 Missing character: There is no д (U+0434) in font cmmi12!
 Missing character: There is no д (U+0434) in font cmmi12!
 Missing character: There is no е (U+0435) in font cmmi12!
-<pictures/circ.png, id=152, 914.33595pt x 923.00835pt>
+<pictures/circ.png, id=154, 914.33595pt x 923.00835pt>
 File: pictures/circ.png Graphic file (type png)
 <use pictures/circ.png>
 Package luatex.def Info: pictures/circ.png  used on input line 91.
@@ -1557,14 +1563,14 @@ Package rerunfilecheck Info: File `Work.out' has not changed.
 (\end occurred when \if on line 106 was incomplete)
 
 Here is how much of LuaTeX's memory you used:
- 42303 strings out of 475704
+ 42314 strings out of 475704
  125236,1977958 words of node,token memory allocated
  1067 words of node memory still in use:
    7 hlist, 2 vlist, 2 rule, 5 glue, 4 kern, 1 glyph, 181 attribute, 58 glue_spe
 c, 91 attribute_list, 2 write nodes
    avail lists: 1:5,2:5129,3:2175,4:326,5:577,6:36,7:3813,8:63,9:1097,10:19,11:4
 52
- 63899 multiletter control sequences out of 65536+600000
+ 63906 multiletter control sequences out of 65536+600000
  90 fonts using 20874863 bytes
  84i,9n,100p,1229b,905s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/WINDOWS/Fonts/times.ttf><C:/WINDOWS/Fonts/timesbd.ttf><C:/Users/1/AppData/Lo
@@ -1580,9 +1586,9 @@ pfb><C:/Users/1/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cms
 y10.pfb><C:/Users/1/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
 /cmsy6.pfb><C:/Users/1/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
 /cm/cmsy8.pfb>
-Output written on Work.pdf (19 pages, 6848016 bytes).
+Output written on Work.pdf (19 pages, 7041295 bytes).
 
-PDF statistics: 226 PDF objects out of 1000 (max. 8388607)
- 41 named destinations out of 1000 (max. 1048576)
+PDF statistics: 228 PDF objects out of 1000 (max. 8388607)
+ 42 named destinations out of 1000 (max. 1048576)
  101 words of extra memory for PDF output out of 10000 (max. 100000000)
 
