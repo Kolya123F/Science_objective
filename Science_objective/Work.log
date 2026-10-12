@@ -1,19 +1,22 @@
-This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.7.15)  14 AUG 2026 14:09
- system commands enabled.
+This is LuaHBTeX, Version 1.24.0 (MiKTeX 25.12) (format=lualatex 2026.8.26)  2 OCT 2026 20:40
+ restricted system commands enabled.
  file:line:error style messages enabled.
-**c:/Users/1/Desktop/Science/Science_objective/Science_objective/Work
-(c:/Users/1/Desktop/Science/Science_objective/Science_objective/Work.tex
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-06-18>
+**c:/Users/kolya/Desktop/Science_objective/Science_objective/Science_objective/
+Work
+
+(c:/Users/kolya/Desktop/Science_objective/Science_objective/Science_objective/W
+ork.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
 Lua module: luaotfload 2024-12-03 v3.29 Lua based OpenType font support
 Lua module: lualibs 2023-07-13 v2.76 ConTeXt Lua standard libraries.
 Lua module: lualibs-extended 2023-07-13 v2.76 ConTeXt Lua libraries -- extended 
 collection.
-luaotfload | conf : Root cache directory is "C:/Users/1/AppData/Local/MiKTeX/lua
-tex-cache/generic/names".
+luaotfload | conf : Root cache directory is "C:/Users/kolya/AppData/Local/MiKTeX
+/luatex-cache/generic/names".
 luaotfload | init : Loading fontloader "fontloader-2023-12-28.lua" from kpse-res
-olved path "C:/Users/1/AppData/Local/Programs/MiKTeX/tex/luatex/luaotfload/fontl
-oader-2023-12-28.lua".
+olved path "C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/luatex/luaotfload/f
+ontloader-2023-12-28.lua".
 Lua-only attribute luaotfload@noligature = 1
 luaotfload | init : Context OpenType loader version 3.134
 Inserting `luaotfload.node_processor' in `pre_linebreak_filter'.
@@ -21,8 +24,8 @@ Inserting `luaotfload.node_processor' in `hpack_filter'.
 Inserting `luaotfload.glyph_stream' in `glyph_stream_provider'.
 Inserting `luaotfload.define_font' in `define_font'.
 Lua-only attribute luaotfload_color_attribute = 2
-luaotfload | conf : Root cache directory is "C:/Users/1/AppData/Local/MiKTeX/lua
-tex-cache/generic/names".
+luaotfload | conf : Root cache directory is "C:/Users/kolya/AppData/Local/MiKTeX
+/luatex-cache/generic/names".
 Inserting `luaotfload.harf.strip_prefix' in `find_opentype_file'.
 Inserting `luaotfload.harf.strip_prefix' in `find_truetype_file'.
 Removing  `luaotfload.glyph_stream' from `glyph_stream_provider'.
@@ -40,63 +43,64 @@ Inserting `luaotfload.aux.fixup_fontdata' in `luaotfload.patch_font_unsafe'.
 Inserting `luaotfload.aux.set_capheight' in `luaotfload.patch_font'.
 Inserting `luaotfload.aux.set_xheight' in `luaotfload.patch_font'.
 Inserting `luaotfload.rewrite_fontname' in `luaotfload.patch_font'.
-Inserting `tracingstacklevels' in `input_level_string'. (C:/Users/1/AppData/Loc
-al/Programs/MiKTeX/tex/latex/base/article.cls
+Inserting `tracingstacklevels' in `input_level_string'. (C:/Users/kolya/AppData
+/Local/Programs/MiKTeX/tex/latex/base/article.cls
 Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/base/size12.clo
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/base/size12.clo
 File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
-luaotfload | db : Font names database loaded from C:/Users/1/AppData/Local/MiKTe
-X/luatex-cache/generic/names/luaotfload-names.luc.gz)
-\c@part=\count274
-\c@section=\count275
-\c@subsection=\count276
-\c@subsubsection=\count277
-\c@paragraph=\count278
-\c@subparagraph=\count279
-\c@figure=\count280
-\c@table=\count281
+luaotfload | db : Font names database loaded from C:/Users/kolya/AppData/Local/M
+iKTeX/luatex-cache/generic/names/luaotfload-names.luc.gz)
+\c@part=\count273
+\c@section=\count274
+\c@subsection=\count275
+\c@subsubsection=\count276
+\c@paragraph=\count277
+\c@subparagraph=\count278
+\c@figure=\count279
+\c@table=\count280
 \abovecaptionskip=\skip49
 \belowcaptionskip=\skip50
-\bibindent=\dimen149
+\bibindent=\dimen147
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/fontspec/fontspec.sty
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/l3packages/xparse/xparse.st
-y (C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/l3kernel/expl3.sty
-Package: expl3 2026-06-18 L3 programming layer (loader) 
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/fontspec/fontspec.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/l3packages/xparse/xpars
+e.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/l3kernel/expl3.sty
+Package: expl3 2025-12-24 L3 programming layer (loader) 
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/l3backend/l3backend-luatex.
-def
-File: l3backend-luatex.def 2026-02-18 L3 backend support: PDF output (LuaTeX)
-\l__color_backend_stack_int=\count282
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/l3backend/l3backend-lua
+tex.def
+File: l3backend-luatex.def 2025-10-09 L3 backend support: PDF output (LuaTeX)
+\l__color_backend_stack_int=\count281
 Inserting `l3color' in `luaotfload.parse_color'.))
 Package: xparse 2025-10-09 L3 Experimental document command parser
 )
 Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
 Lua module: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/fontspec/fontspec-luatex.st
-y
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/fontspec/fontspec-luate
+x.sty
 Package: fontspec-luatex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaT
 eX
-\l__fontspec_script_int=\count283
-\l__fontspec_language_int=\count284
-\l__fontspec_strnum_int=\count285
-\l__fontspec_tmp_int=\count286
-\l__fontspec_tmpa_int=\count287
-\l__fontspec_tmpb_int=\count288
-\l__fontspec_tmpc_int=\count289
-\l__fontspec_em_int=\count290
-\l__fontspec_emdef_int=\count291
-\l__fontspec_strong_int=\count292
-\l__fontspec_strongdef_int=\count293
-\l__fontspec_tmpa_dim=\dimen150
-\l__fontspec_tmpb_dim=\dimen151
-\l__fontspec_tmpc_dim=\dimen152
- (C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/base/fontenc.sty
+\l__fontspec_script_int=\count282
+\l__fontspec_language_int=\count283
+\l__fontspec_strnum_int=\count284
+\l__fontspec_tmp_int=\count285
+\l__fontspec_tmpa_int=\count286
+\l__fontspec_tmpb_int=\count287
+\l__fontspec_tmpc_int=\count288
+\l__fontspec_em_int=\count289
+\l__fontspec_emdef_int=\count290
+\l__fontspec_strong_int=\count291
+\l__fontspec_strongdef_int=\count292
+\l__fontspec_tmpa_dim=\dimen148
+\l__fontspec_tmpb_dim=\dimen149
+\l__fontspec_tmpc_dim=\dimen150
+ (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/base/fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/fontspec/fontspec.cfg)))
-luaotfload | cache : Lookup cache loaded from C:/Users/1/AppData/Local/MiKTeX/lu
-atex-cache/generic/names/luaotfload-lookup-cache.luc.
+) (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/fontspec/fontspec.cfg
+)))
+luaotfload | cache : Lookup cache loaded from C:/Users/kolya/AppData/Local/MiKTe
+X/luatex-cache/generic/names/luaotfload-lookup-cache.luc.
 
 Package fontspec Info: 
 (fontspec)             Font family 'TimesNewRoman(0)' created for font 'Times
@@ -106,36 +110,28 @@ Package fontspec Info:
 (fontspec)             series/shapes:
 (fontspec)              
 (fontspec)             - 'normal' (m/n) with NFSS spec.: <->"name:Times New
-(fontspec)             Roman:mode=node;script=latn;language=dflt;+tlig;"
-(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: <->"name:Times
-(fontspec)             New
-(fontspec)             Roman:mode=node;script=latn;language=dflt;+tlig;+smcp;"
+(fontspec)             Roman:mode=node;language=dflt;+tlig;"
 (fontspec)             - 'bold' (b/n) with NFSS spec.: <->"name:Times New
-(fontspec)             Roman/B:mode=node;script=latn;language=dflt;+tlig;"
+(fontspec)             Roman/B:mode=node;language=dflt;+tlig;"
 (fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
 (fontspec)             <->"name:Times New
-(fontspec)             Roman/B:mode=node;script=latn;language=dflt;+tlig;+smcp;
-"
+(fontspec)             Roman/B:mode=node;language=dflt;+tlig;+smcp;"
 (fontspec)             - 'italic' (m/it) with NFSS spec.: <->"name:Times New
-(fontspec)             Roman/I:mode=node;script=latn;language=dflt;+tlig;"
+(fontspec)             Roman/I:mode=node;language=dflt;+tlig;"
 (fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
 (fontspec)             <->"name:Times New
-(fontspec)             Roman/I:mode=node;script=latn;language=dflt;+tlig;+smcp;
-"
+(fontspec)             Roman/I:mode=node;language=dflt;+tlig;+smcp;"
 (fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->"name:Times
-(fontspec)             New
-(fontspec)             Roman/BI:mode=node;script=latn;language=dflt;+tlig;"
+(fontspec)             New Roman/BI:mode=node;language=dflt;+tlig;"
 (fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
 (fontspec)             <->"name:Times New
-(fontspec)             Roman/BI:mode=node;script=latn;language=dflt;+tlig;+smcp
-;"
+(fontspec)             Roman/BI:mode=node;language=dflt;+tlig;+smcp;"
 
+ (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/babel/babel.sty
+Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/babel/babel.sty
-Package: babel 2026/06/14 v26.9 The multilingual framework for LuaLaTeX, pdfLaT
-eX and XeLaTeX
-
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/babel/luababel.def
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/babel/luababel.def
 \bbl@readstream=\read2
 \l@afrikaans=\language2
 Package babel Info: Non-standard hyphenation setup on input line 118.
@@ -218,46 +214,47 @@ Package babel Info: Non-standard hyphenation setup on input line 118.
 \babelcatcodetablenum=\catcodetable14
 \bbl@pattcodes=\catcodetable15
 )
-\babel@savecnt=\count294
+\babel@savecnt=\count293
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
-ne 2084.
+ne 2068.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
-ne 2086.
+ne 2070.
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
-e 2088.
+e 2072.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
-e 2089.
+e 2073.
 LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
-on input line 2090.
+on input line 2074.
 LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
-on input line 2092.
+on input line 2076.
 LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
-on input line 2117.
-\U@D=\dimen153
+on input line 2101.
+\U@D=\dimen151
 \l@unhyphenated=\language79
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/babel/luababel.def
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/babel/luababel.def
 \bbl@attr@locale=\attribute4
 )
 Package babel Info: Configuration files are deprecated, as
 (babel)             they can break document portability.
-(babel)             Reported on input line 4252.
+(babel)             Reported on input line 4196.
 
 *************************************
 * Local config file bblopts.cfg used
 *
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/arabi/bblopts.cfg
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/arabi/bblopts.cfg
 File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
  babel
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/babel/locale/en/babel-eng
-lish.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/babel/locale/ru/babel-rus
-sian.tex)
-Package babel Info: Importing font and identification data for 'english'
-(babel)             from babel-en.ini. Reported on input line 4380.
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/babel/locale/en/babel
+-english.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/babel/locale/ru/babel
+-russian.tex)
+Package babel Info: Importing font and identification data for english
+(babel)             from babel-en.ini. Reported on input line 4320.
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/babel-english/english.ldf
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/babel-english/english.l
+df
 Language: english 2017/06/06 v3.3r English support from the babel system
 Package babel Info: Hyphen rules for 'canadian' set to \l@english
 (babel)             (\language0). Reported on input line 102.
@@ -266,78 +263,75 @@ Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
 Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
 (babel)             (\language74). Reported on input line 108.
 )
-Package babel Info: Importing font and identification data for 'russian'
-(babel)             from babel-ru.ini. Reported on input line 4380.
+Package babel Info: Importing font and identification data for russian
+(babel)             from babel-ru.ini. Reported on input line 4320.
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/babel-russian/russianb.ldf
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/babel-russian/russianb.
+ldf
 File: russianb.ldf 2021/01/10 1.3m Russian support for the Babel system
 Language: russian 2020/09/09 1.3k Russian support for the Babel system
 Package babel Info: Making " an active character on input line 124.
 Package babel Info: Default for \cyrdash is provided on input line 163.
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/hyph-utf8/loadhyph/loadhy
-ph-ru.tex UTF-8 Russian hyphenation patterns
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/hyph-utf8/patterns/tex/hy
-ph-ru.tex)))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/babel/cyrl2uni.def
-File: cyrl2uni.def 2026/05/03 v0.3 Map to Unicode from Cyrillic LICR
-))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/hyph-utf8/loadhyph/lo
+adhyph-ru.tex UTF-8 Russian hyphenation patterns
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/hyph-utf8/patterns/te
+x/hyph-ru.tex))))
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.sty
 Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/etoolbox/etoolbox.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/etoolbox/etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count295
+\etb@tempcnta=\count294
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/graphics/keyval.sty
-Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks17
 )
-\csq@reset=\count296
-\csq@gtype=\count297
-\csq@glevel=\count298
-\csq@qlevel=\count299
-\csq@maxlvl=\count300
-\csq@tshold=\count301
+\csq@reset=\count295
+\csq@gtype=\count296
+\csq@glevel=\count297
+\csq@qlevel=\count298
+\csq@maxlvl=\count299
+\csq@tshold=\count300
 \csq@ltx@everypar=\toks18
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.def
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.def
 File: csquotes.def 2026-05-19 v5.2p csquotes generic definitions (JAW)
 )
 Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
 Package csquotes Info: ... configuration file loaded successfully.
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.cfg
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.cfg
 File: csquotes.cfg 
-))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsmath.sty
-Package: amsmath 2026/05/19 v2.18d AMS math features
+)) (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
 \@mathmargin=\skip51
 
 For additional information on amsmath, use the `?' option.
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amstext.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsgen.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks19
-\ex@=\dimen154
+\ex@=\dimen152
 ))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsbsy.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
-\pmbraise@=\dimen155
+\pmbraise@=\dimen153
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsopn.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
-\inf@bad=\count302
+\inf@bad=\count301
 LaTeX Info: Redefining \frac on input line 235.
-\uproot@=\count303
-\leftroot@=\count304
+\uproot@=\count302
+\leftroot@=\count303
 LaTeX Info: Redefining \overline on input line 398.
 LaTeX Info: Redefining \colon on input line 409.
-\classnum@=\count305
-\DOTSCASE@=\count306
+\classnum@=\count304
+\DOTSCASE@=\count305
 LaTeX Info: Redefining \ldots on input line 495.
 LaTeX Info: Redefining \dots on input line 498.
 LaTeX Info: Redefining \cdots on input line 619.
@@ -347,41 +341,41 @@ LaTeX Info: Redefining \big on input line 721.
 LaTeX Info: Redefining \Big on input line 722.
 LaTeX Info: Redefining \bigg on input line 723.
 LaTeX Info: Redefining \Bigg on input line 724.
-\big@size=\dimen156
+\big@size=\dimen154
 LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
 LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
-\macc@depth=\count307
+\macc@depth=\count306
 LaTeX Info: Redefining \bmod on input line 904.
 LaTeX Info: Redefining \pmod on input line 909.
 LaTeX Info: Redefining \smash on input line 939.
 LaTeX Info: Redefining \relbar on input line 969.
 LaTeX Info: Redefining \Relbar on input line 970.
-\c@MaxMatrixCols=\count308
+\c@MaxMatrixCols=\count307
 \dotsspace@=\muskip17
-\c@parentequation=\count309
-\dspbrk@lvl=\count310
+\c@parentequation=\count308
+\dspbrk@lvl=\count309
 \tag@help=\toks20
-\row@=\count311
-\column@=\count312
-\maxfields@=\count313
+\row@=\count310
+\column@=\count311
+\maxfields@=\count312
 \andhelp@=\toks21
-\eqnshift@=\dimen157
-\alignsep@=\dimen158
-\tagshift@=\dimen159
-\tagwidth@=\dimen160
-\totwidth@=\dimen161
-\lineht@=\dimen162
+\eqnshift@=\dimen155
+\alignsep@=\dimen156
+\tagshift@=\dimen157
+\tagwidth@=\dimen158
+\totwidth@=\dimen159
+\lineht@=\dimen160
 \@envbody=\toks22
 \multlinegap=\skip52
 \multlinetaggap=\skip53
 \mathdisplay@stack=\toks23
-LaTeX Info: Redefining \[ on input line 2965.
-LaTeX Info: Redefining \] on input line 2966.
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/amssymb.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/amsfonts.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \symAMSa=\mathgroup4
 \symAMSb=\mathgroup5
@@ -389,153 +383,155 @@ LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
 ))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/mathtools/mathtools.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/mathtools/mathtools.sty
 Package: mathtools 2024/10/04 v1.31 mathematical typesetting tools
-
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/tools/calc.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/tools/calc.sty
 Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
-\calc@Acount=\count314
-\calc@Bcount=\count315
-\calc@Adimen=\dimen163
-\calc@Bdimen=\dimen164
+\calc@Acount=\count313
+\calc@Bcount=\count314
+\calc@Adimen=\dimen161
+\calc@Bdimen=\dimen162
 \calc@Askip=\skip54
 \calc@Bskip=\skip55
 LaTeX Info: Redefining \setlength on input line 86.
 LaTeX Info: Redefining \addtolength on input line 87.
-\calc@Ccount=\count316
+\calc@Ccount=\count315
 \calc@Cskip=\skip56
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/mathtools/mhsetup.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/mathtools/mhsetup.sty
 Package: mhsetup 2021/03/18 v1.4 programming setup (MH)
 )
-\g_MT_multlinerow_int=\count317
-\l_MT_multwidth_dim=\dimen165
+\g_MT_multlinerow_int=\count316
+\l_MT_multwidth_dim=\dimen163
 \origjot=\skip57
-\l_MT_shortvdotswithinadjustabove_dim=\dimen166
-\l_MT_shortvdotswithinadjustbelow_dim=\dimen167
-\l_MT_above_intertext_sep=\dimen168
-\l_MT_below_intertext_sep=\dimen169
-\l_MT_above_shortintertext_sep=\dimen170
-\l_MT_below_shortintertext_sep=\dimen171
+\l_MT_shortvdotswithinadjustabove_dim=\dimen164
+\l_MT_shortvdotswithinadjustbelow_dim=\dimen165
+\l_MT_above_intertext_sep=\dimen166
+\l_MT_below_intertext_sep=\dimen167
+\l_MT_above_shortintertext_sep=\dimen168
+\l_MT_below_shortintertext_sep=\dimen169
 \xmathstrut@box=\box55
-\xmathstrut@dim=\dimen172
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/graphics/graphicx.sty
-Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+\xmathstrut@dim=\dimen170
+) (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/graphics/graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/graphics/graphics.sty
-Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/graphics/trig.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/graphics/trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/graphics-cfg/graphics.cfg
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/graphics-cfg/graphics.c
+fg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: luatex.def on input line 106.
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/graphics-def/luatex.def
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/graphics-def/luatex.def
 File: luatex.def 2025/09/29 v1.2f Graphics/color driver for luatex
 ))
-\Gin@req@height=\dimen173
-\Gin@req@width=\dimen174
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/float/float.sty
+\Gin@req@height=\dimen171
+\Gin@req@width=\dimen172
+) (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count318
+\c@float@type=\count317
 \float@exts=\toks24
 \float@box=\box56
 \@float@everytoks=\toks25
 \@floatcapt=\box57
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgf/frontendlayer/tikz.sty
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgf/basiclayer/pgf.sty
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgf/utilities/pgfrcs.sty
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfutil-com
-mon.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/pgf/frontendlayer/tikz.
+sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/pgf/basiclayer/pgf.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/pgf/utilities/pgfrcs.st
+y
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfutil
+-common.tex
 \pgfutil@everybye=\toks26
-\pgfutil@tempdima=\dimen175
-\pgfutil@tempdimb=\dimen176
+\pgfutil@tempdima=\dimen173
+\pgfutil@tempdimb=\dimen174
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfutil-lat
-ex.def
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfutil
+-latex.def
 \pgfutil@abb=\box58
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfrcs.code
-.tex (C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/pgf.revision.tex
-)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfrcs.
+code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/pgf.revision.tex)
 Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
 ))
 Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgf/basiclayer/pgfcore.sty
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgf/systemlayer/pgfsys.sty
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgfsys.co
-de.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/pgf/basiclayer/pgfcore.
+sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/pgf/systemlayer/pgfsys.
+sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgfsy
+s.code.tex
 Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfkeys.cod
-e.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfkeys
+.code.tex
 \pgfkeys@pathtoks=\toks27
 \pgfkeys@temptoks=\toks28
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfkeyslibr
-aryfiltered.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfkeys
+libraryfiltered.code.tex
 \pgfkeys@tmptoks=\toks29
 ))
-\pgf@x=\dimen177
-\pgf@y=\dimen178
-\pgf@xa=\dimen179
-\pgf@ya=\dimen180
-\pgf@xb=\dimen181
-\pgf@yb=\dimen182
-\pgf@xc=\dimen183
-\pgf@yc=\dimen184
-\pgf@xd=\dimen185
-\pgf@yd=\dimen186
+\pgf@x=\dimen175
+\pgf@y=\dimen176
+\pgf@xa=\dimen177
+\pgf@ya=\dimen178
+\pgf@xb=\dimen179
+\pgf@yb=\dimen180
+\pgf@xc=\dimen181
+\pgf@yc=\dimen182
+\pgf@xd=\dimen183
+\pgf@yd=\dimen184
 \w@pgf@writea=\write3
 \r@pgf@reada=\read3
-\c@pgf@counta=\count319
-\c@pgf@countb=\count320
-\c@pgf@countc=\count321
-\c@pgf@countd=\count322
+\c@pgf@counta=\count318
+\c@pgf@countb=\count319
+\c@pgf@countc=\count320
+\c@pgf@countd=\count321
 \t@pgf@toka=\toks30
 \t@pgf@tokb=\toks31
 \t@pgf@tokc=\toks32
-\pgf@sys@id@count=\count323
+\pgf@sys@id@count=\count322
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgf.cfg
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgf.c
+fg
 File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
 )
 Driver file for pgf: pgfsys-luatex.def
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgfsys-lu
-atex.def
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgfsy
+s-luatex.def
 File: pgfsys-luatex.def 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgfsys-co
-mmon-pdf.def
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgfsy
+s-common-pdf.def
 File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
 )))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgfsyssof
-tpath.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgfsy
+ssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfsyssoftpath@smallbuffer@items=\count324
-\pgfsyssoftpath@bigbuffer@items=\count325
+\pgfsyssoftpath@smallbuffer@items=\count323
+\pgfsyssoftpath@bigbuffer@items=\count324
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgfsyspro
-tocol.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/systemlayer/pgfsy
+sprotocol.code.tex
 File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/graphics-cfg/color.cfg
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/graphics-cfg/color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: luatex.def on input line 274.
-
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/graphics/mathcolor.ltx)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/graphics/mathcolor.ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
 Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
 Package xcolor Info: Model `RGB' extended on input line 1365.
@@ -546,515 +542,490 @@ Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcore.co
-de.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+e.code.tex
 Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmath.code.tex
-
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathutil.code
-.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathparser.co
-de.tex
-\pgfmath@dimen=\dimen187
-\pgfmath@count=\count326
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmath.code
+.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathutil.
+code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathparse
+r.code.tex
+\pgfmath@dimen=\dimen185
+\pgfmath@count=\count325
 \pgfmath@box=\box59
 \pgfmath@toks=\toks33
 \pgfmath@stack@operand=\toks34
 \pgfmath@stack@operation=\toks35
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunctions
-.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunctions
-.basic.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunctions
-.trigonometric.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunctions
-.random.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunctions
-.comparison.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunctions
-.base.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunctions
-.round.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunctions
-.misc.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunctions
-.integerarithmetics.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathcalc.code
-.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfloat.cod
-e.tex
-\c@pgfmathroundto@lastzeros=\count327
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunct
+ions.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunct
+ions.basic.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunct
+ions.trigonometric.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunct
+ions.random.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunct
+ions.comparison.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunct
+ions.base.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunct
+ions.round.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunct
+ions.misc.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfunct
+ions.integerarithmetics.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathcalc.
+code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmathfloat
+.code.tex
+\c@pgfmathroundto@lastzeros=\count326
 ))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfint.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepoi
-nts.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfint.code.
+tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+epoints.code.tex
 File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@picminx=\dimen188
-\pgf@picmaxx=\dimen189
-\pgf@picminy=\dimen190
-\pgf@picmaxy=\dimen191
-\pgf@pathminx=\dimen192
-\pgf@pathmaxx=\dimen193
-\pgf@pathminy=\dimen194
-\pgf@pathmaxy=\dimen195
-\pgf@xx=\dimen196
-\pgf@xy=\dimen197
-\pgf@yx=\dimen198
-\pgf@yy=\dimen199
-\pgf@zx=\dimen256
-\pgf@zy=\dimen257
+\pgf@picminx=\dimen186
+\pgf@picmaxx=\dimen187
+\pgf@picminy=\dimen188
+\pgf@picmaxy=\dimen189
+\pgf@pathminx=\dimen190
+\pgf@pathmaxx=\dimen191
+\pgf@pathminy=\dimen192
+\pgf@pathmaxy=\dimen193
+\pgf@xx=\dimen194
+\pgf@xy=\dimen195
+\pgf@yx=\dimen196
+\pgf@yy=\dimen197
+\pgf@zx=\dimen198
+\pgf@zy=\dimen199
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepat
-hconstruct.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+epathconstruct.code.tex
 File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@path@lastx=\dimen258
-\pgf@path@lasty=\dimen259
+\pgf@path@lastx=\dimen256
+\pgf@path@lasty=\dimen257
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepat
-husage.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+epathusage.code.tex
 File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@shorten@end@additional=\dimen260
-\pgf@shorten@start@additional=\dimen261
+\pgf@shorten@end@additional=\dimen258
+\pgf@shorten@start@additional=\dimen259
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcoresco
-pes.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+escopes.code.tex
 File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfpic=\box60
 \pgf@hbox=\box61
 \pgf@layerbox@main=\box62
-\pgf@picture@serial@count=\count328
+\pgf@picture@serial@count=\count327
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcoregra
-phicstate.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+egraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgflinewidth=\dimen262
+\pgflinewidth=\dimen260
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcoretra
-nsformations.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+etransformations.code.tex
 File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@pt@x=\dimen263
-\pgf@pt@y=\dimen264
-\pgf@pt@temp=\dimen265
+\pgf@pt@x=\dimen261
+\pgf@pt@y=\dimen262
+\pgf@pt@temp=\dimen263
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcorequi
-ck.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+equick.code.tex
 File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcoreobj
-ects.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+eobjects.code.tex
 File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepat
-hprocessing.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+epathprocessing.code.tex
 File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcorearr
-ows.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+earrows.code.tex
 File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfarrowsep=\dimen266
+\pgfarrowsep=\dimen264
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcoresha
-de.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+eshade.code.tex
 File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@max=\dimen267
-\pgf@sys@shading@range@num=\count329
-\pgf@shadingcount=\count330
+\pgf@max=\dimen265
+\pgf@sys@shading@range@num=\count328
+\pgf@shadingcount=\count329
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcoreima
-ge.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+eimage.code.tex
 File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcoreext
-ernal.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+eexternal.code.tex
 File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfexternal@startupbox=\box63
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcorelay
-ers.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+elayers.code.tex
 File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcoretra
-nsparency.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+etransparency.code.tex
 File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepat
-terns.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+epatterns.code.tex
 File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcorerdf
-.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/basiclayer/pgfcor
+erdf.code.tex
 File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/modules/pgfmoduleshap
-es.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/modules/pgfmodule
+shapes.code.tex
 File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfnodeparttextbox=\box64
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/modules/pgfmoduleplot
-.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/modules/pgfmodule
+plot.code.tex
 File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgf/compatibility/pgfcomp-v
-ersion-0-65.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/pgf/compatibility/pgfco
+mp-version-0-65.sty
 Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@nodesepstart=\dimen268
-\pgf@nodesepend=\dimen269
+\pgf@nodesepstart=\dimen266
+\pgf@nodesepend=\dimen267
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgf/compatibility/pgfcomp-v
-ersion-1-18.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/pgf/compatibility/pgfco
+mp-version-1-18.sty
 Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
 ))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgf/utilities/pgffor.sty
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgf/utilities/pgfkeys.sty
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfkeys.cod
-e.tex))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgf/math/pgfmath.sty
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmath.code.tex
-))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgffor.code
-.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/pgf/utilities/pgffor.st
+y
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/pgf/utilities/pgfkeys.s
+ty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgfkeys
+.code.tex))
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/pgf/math/pgfmath.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/math/pgfmath.code
+.tex))
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/utilities/pgffor.
+code.tex
 Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
-\pgffor@iter=\dimen270
-\pgffor@skip=\dimen271
+\pgffor@iter=\dimen268
+\pgffor@skip=\dimen269
 \pgffor@stack=\toks36
 \pgffor@toks=\toks37
 ))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tikz/ti
-kz.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
+z/tikz.code.tex
 Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/pgflibraryp
-lothandlers.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/pgflibr
+aryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@plot@mark@count=\count331
-\pgfplotmarksize=\dimen272
+\pgf@plot@mark@count=\count330
+\pgfplotmarksize=\dimen270
 )
-\tikz@lastx=\dimen273
-\tikz@lasty=\dimen274
-\tikz@lastxsaved=\dimen275
-\tikz@lastysaved=\dimen276
-\tikz@lastmovetox=\dimen277
-\tikz@lastmovetoy=\dimen278
-\tikzleveldistance=\dimen279
-\tikzsiblingdistance=\dimen280
+\tikz@lastx=\dimen271
+\tikz@lasty=\dimen272
+\tikz@lastxsaved=\dimen273
+\tikz@lastysaved=\dimen274
+\tikz@lastmovetox=\dimen275
+\tikz@lastmovetoy=\dimen276
+\tikzleveldistance=\dimen277
+\tikzsiblingdistance=\dimen278
 \tikz@figbox=\box65
 \tikz@figbox@bg=\box66
 \tikz@tempbox=\box67
 \tikz@tempbox@bg=\box68
-\tikztreelevel=\count332
-\tikznumberofchildren=\count333
-\tikznumberofcurrentchild=\count334
-\tikz@fig@count=\count335
+\tikztreelevel=\count331
+\tikznumberofchildren=\count332
+\tikznumberofcurrentchild=\count333
+\tikz@fig@count=\count334
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/modules/pgfmodulematr
-ix.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/modules/pgfmodule
+matrix.code.tex
 File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfmatrixcurrentrow=\count336
-\pgfmatrixcurrentcolumn=\count337
-\pgf@matrix@numberofcolumns=\count338
+\pgfmatrixcurrentrow=\count335
+\pgfmatrixcurrentcolumn=\count336
+\pgf@matrix@numberofcolumns=\count337
 )
-\tikz@expandcount=\count339
+\tikz@expandcount=\count338
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tikz/li
-braries/tikzlibrarytopaths.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
+z/libraries/tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgf/frontendlayer/libraries
-/tikzlibraryexternal.code.tex
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pdftexcmds/pdftexcmds.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/infwarerr/infwarerr.sty
-Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/iftex/iftex.sty
-Package: iftex 2024/12/12 v1.0g TeX engine tests
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/ltxcmds/ltxcmds.sty
-Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
-)
-Package pdftexcmds Info: \pdf@primitive is available.
-Package pdftexcmds Info: \pdf@ifprimitive is available.
-Package pdftexcmds Info: \pdfdraftmode found.
-\pdftexcmds@toks=\toks38
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/base/atveryend-ltx.sty
-Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
-kage
-with kernel methods
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tikz/li
-braries/tikzexternalshared.code.tex))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tikz/li
-braries/tikzlibrarypatterns.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
+z/libraries/tikzlibrarypatterns.code.tex
 File: tikzlibrarypatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/pgflibraryp
-atterns.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/pgflibr
+arypatterns.code.tex
 File: pgflibrarypatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/pgflibrarya
-rrows.meta.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/pgflibr
+aryarrows.meta.code.tex
 File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfarrowinset=\dimen281
-\pgfarrowlength=\dimen282
-\pgfarrowwidth=\dimen283
-\pgfarrowlinewidth=\dimen284
+\pgfarrowinset=\dimen279
+\pgfarrowlength=\dimen280
+\pgfarrowwidth=\dimen281
+\pgfarrowlinewidth=\dimen282
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tikz/li
-braries/tikzlibrarycalc.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
+z/libraries/tikzlibrarycalc.code.tex
 File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tikz/li
-braries/tikzlibrarypositioning.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
+z/libraries/tikzlibrarypositioning.code.tex
 File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/pgfplots/pgfplots.sty
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.revisio
-n.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/pgfplots/pgfplots.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.rev
+ision.tex)
 Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.code.te
-x
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotscore.cod
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.cod
 e.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotscore
+.code.tex
 Package pgfplots info on input line 124: Initializing with LUA version Lua 5.3
 \pgfplots@luabackend@table=\catcodetable16
-\t@pgfplots@toka=\toks39
-\t@pgfplots@tokb=\toks40
-\t@pgfplots@tokc=\toks41
-\pgfplots@tmpa=\dimen285
-\c@pgfplots@coordindex=\count340
-\c@pgfplots@scanlineindex=\count341
+\t@pgfplots@toka=\toks38
+\t@pgfplots@tokb=\toks39
+\t@pgfplots@tokc=\toks40
+\pgfplots@tmpa=\dimen283
+\c@pgfplots@coordindex=\count339
+\c@pgfplots@scanlineindex=\count340
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/sys/pgfplotssysg
-eneric.code.tex))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/libs/pgfplotslib
-rary.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/oldpgfcompatib/p
-gfplotsoldpgfsupp_loader.code.tex
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/pgflibraryf
-pu.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/sys/pgfplots
+sysgeneric.code.tex))
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/libs/pgfplot
+slibrary.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/oldpgfcompat
+ib/pgfplotsoldpgfsupp_loader.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/pgflibr
+aryfpu.code.tex)
 Package pgfplots: loading complementary utilities for your pgf version...
-\t@pgf@toka=\toks42
-\t@pgf@tokb=\toks43
-\t@pgf@tokc=\toks44
+\t@pgf@toka=\toks41
+\t@pgf@tokb=\toks42
+\t@pgf@tokc=\toks43
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/oldpgfcompatib/p
-gfplotsoldpgfsupp_pgfutil-common-lists.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/luamath/pgf
-libraryluamath.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/oldpgfcompat
+ib/pgfplotsoldpgfsupp_pgfutil-common-lists.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/luamath
+/pgflibraryluamath.code.tex)
 Package pgfplots info on input line 290: luamath library shipped with pgf 3.1.1
 1a is up-to-date
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplotsuti
-l.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplot
+sutil.code.tex
 Package pgfplots info on input line 82: Found new luatex: initializing lua comm
 ands instead of write18 (shell-escape)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/liststructure/pg
-fplotsliststructure.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/liststructure/pg
-fplotsliststructureext.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/liststructure/pg
-fplotsarray.code.tex
-\c@pgfplotsarray@tmp=\count342
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/liststructur
+e/pgfplotsliststructure.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/liststructur
+e/pgfplotsliststructureext.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/liststructur
+e/pgfplotsarray.code.tex
+\c@pgfplotsarray@tmp=\count341
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/liststructure/pg
-fplotsmatrix.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/numtable/pgfplot
-stableshared.code.tex
-\c@pgfplotstable@counta=\count343
-\t@pgfplotstable@a=\toks45
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/liststructur
+e/pgfplotsmatrix.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/numtable/pgf
+plotstableshared.code.tex
+\c@pgfplotstable@counta=\count342
+\t@pgfplotstable@a=\toks44
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/liststructure/pg
-fplotsdeque.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplotsbin
-ary.code.tex
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplotsbin
-ary.data.code.tex))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplotsuti
-l.verb.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/libs/pgflibraryp
-gfplots.surfshading.code.tex
-\c@pgfplotslibrarysurf@no=\count344
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/liststructur
+e/pgfplotsdeque.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplot
+sbinary.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplot
+sbinary.data.code.tex))
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplot
+sutil.verb.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/libs/pgflibr
+arypgfplots.surfshading.code.tex
+\c@pgfplotslibrarysurf@no=\count343
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/sys/pgflibrarypg
-fplots.surfshading.pgfsys-luatex.def)))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplotscol
-ormap.code.tex
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplotscol
-or.code.tex))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotsstackedp
-lots.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotsplothand
-lers.code.tex
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotsmeshplot
-handler.code.tex
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotsmeshplot
-image.code.tex)))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.scaling
-.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotscoordpro
-cessing.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.errorba
-rs.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.markers
-.code.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotsticks.co
-de.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.paths.c
-ode.tex)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tikz/li
-braries/tikzlibrarydecorations.code.tex
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/modules/pgfmoduledeco
-rations.code.tex
-\pgfdecoratedcompleteddistance=\dimen286
-\pgfdecoratedremainingdistance=\dimen287
-\pgfdecoratedinputsegmentcompleteddistance=\dimen288
-\pgfdecoratedinputsegmentremainingdistance=\dimen289
-\pgf@decorate@distancetomove=\dimen290
-\pgf@decorate@repeatstate=\count345
-\pgfdecorationsegmentamplitude=\dimen291
-\pgfdecorationsegmentlength=\dimen292
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/sys/pgflibra
+rypgfplots.surfshading.pgfsys-luatex.def)))
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplot
+scolormap.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/util/pgfplot
+scolor.code.tex))
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotsstac
+kedplots.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotsplot
+handlers.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotsmesh
+plothandler.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotsmesh
+plotimage.code.tex)))
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.sca
+ling.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotscoor
+dprocessing.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.err
+orbars.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.mar
+kers.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplotstick
+s.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/pgfplots.pat
+hs.code.tex)
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
+z/libraries/tikzlibrarydecorations.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/modules/pgfmodule
+decorations.code.tex
+\pgfdecoratedcompleteddistance=\dimen284
+\pgfdecoratedremainingdistance=\dimen285
+\pgfdecoratedinputsegmentcompleteddistance=\dimen286
+\pgfdecoratedinputsegmentremainingdistance=\dimen287
+\pgf@decorate@distancetomove=\dimen288
+\pgf@decorate@repeatstate=\count344
+\pgfdecorationsegmentamplitude=\dimen289
+\pgfdecorationsegmentlength=\dimen290
 )
 \tikz@lib@dec@box=\box69
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tikz/li
-braries/tikzlibrarydecorations.pathmorphing.code.tex
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/decorations
-/pgflibrarydecorations.pathmorphing.code.tex))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tikz/li
-braries/tikzlibrarydecorations.pathreplacing.code.tex
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/decorations
-/pgflibrarydecorations.pathreplacing.code.tex))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/libs/tikzlibrary
-pgfplots.contourlua.code.tex)
-\pgfplots@numplots=\count346
-\pgfplots@xmin@reg=\dimen293
-\pgfplots@xmax@reg=\dimen294
-\pgfplots@ymin@reg=\dimen295
-\pgfplots@ymax@reg=\dimen296
-\pgfplots@zmin@reg=\dimen297
-\pgfplots@zmax@reg=\dimen298
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
+z/libraries/tikzlibrarydecorations.pathmorphing.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/decorat
+ions/pgflibrarydecorations.pathmorphing.code.tex))
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
+z/libraries/tikzlibrarydecorations.pathreplacing.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/decorat
+ions/pgflibrarydecorations.pathreplacing.code.tex))
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgfplots/libs/tikzlib
+rarypgfplots.contourlua.code.tex)
+\pgfplots@numplots=\count345
+\pgfplots@xmin@reg=\dimen291
+\pgfplots@xmax@reg=\dimen292
+\pgfplots@ymin@reg=\dimen293
+\pgfplots@ymax@reg=\dimen294
+\pgfplots@zmin@reg=\dimen295
+\pgfplots@zmax@reg=\dimen296
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tikz/li
-braries/tikzlibraryplotmarks.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/frontendlayer/tik
+z/libraries/tikzlibraryplotmarks.code.tex
 File: tikzlibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/pgflibraryp
-lotmarks.code.tex
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pgf/libraries/pgflibr
+aryplotmarks.code.tex
 File: pgflibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/caption/subcaption.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/caption/subcaption.sty
 Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/caption/caption.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/caption/caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/caption/caption3.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/caption/caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
-\caption@tempdima=\dimen299
-\captionmargin=\dimen300
-\caption@leftmargin=\dimen301
-\caption@rightmargin=\dimen302
-\caption@width=\dimen303
-\caption@indent=\dimen304
-\caption@parindent=\dimen305
-\caption@hangindent=\dimen306
+\caption@tempdima=\dimen297
+\captionmargin=\dimen298
+\caption@leftmargin=\dimen299
+\caption@rightmargin=\dimen300
+\caption@width=\dimen301
+\caption@indent=\dimen302
+\caption@parindent=\dimen303
+\caption@hangindent=\dimen304
 Package caption Info: Standard document class detected.
 )
-\c@caption@flags=\count347
-\c@continuedfloat=\count348
+\c@caption@flags=\count346
+\c@continuedfloat=\count347
 Package caption Info: float package is loaded.
 )
 Package caption Info: New subtype `subfigure' on input line 238.
-\c@subfigure=\count349
+\c@subfigure=\count348
 Package caption Info: New subtype `subtable' on input line 238.
-\c@subtable=\count350
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/booktabs/booktabs.sty
+\c@subtable=\count349
+) (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/booktabs/booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
-\heavyrulewidth=\dimen307
-\lightrulewidth=\dimen308
-\cmidrulewidth=\dimen309
-\belowrulesep=\dimen310
-\belowbottomsep=\dimen311
-\aboverulesep=\dimen312
-\abovetopsep=\dimen313
-\cmidrulesep=\dimen314
-\cmidrulekern=\dimen315
-\defaultaddspace=\dimen316
-\@cmidla=\count351
-\@cmidlb=\count352
-\@aboverulesep=\dimen317
-\@belowrulesep=\dimen318
-\@thisruleclass=\count353
-\@lastruleclass=\count354
-\@thisrulewidth=\dimen319
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/multirow/multirow.sty
+\heavyrulewidth=\dimen305
+\lightrulewidth=\dimen306
+\cmidrulewidth=\dimen307
+\belowrulesep=\dimen308
+\belowbottomsep=\dimen309
+\aboverulesep=\dimen310
+\abovetopsep=\dimen311
+\cmidrulesep=\dimen312
+\cmidrulekern=\dimen313
+\defaultaddspace=\dimen314
+\@cmidla=\count350
+\@cmidlb=\count351
+\@aboverulesep=\dimen315
+\@belowrulesep=\dimen316
+\@thisruleclass=\count352
+\@lastruleclass=\count353
+\@thisrulewidth=\dimen317
+) (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/multirow/multirow.sty
 Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
 \multirow@colwidth=\skip58
-\multirow@cntb=\count355
+\multirow@cntb=\count354
 \multirow@dima=\skip59
-\bigstrutjot=\dimen320
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/tools/array.sty
-Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
-\col@sep=\dimen321
+\bigstrutjot=\dimen318
+) (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/tools/array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen319
 \ar@mcellbox=\box70
-\extrarowheight=\dimen322
-\NC@list=\toks46
+\extrarowheight=\dimen320
+\NC@list=\toks45
 \extratabsurround=\skip60
 \backup@length=\skip61
 \ar@cellbox=\box71
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/geometry/geometry.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/geometry/geometry.sty
 Package: geometry 2026/03/07 v6.0 Page Geometry
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/iftex/ifvtex.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/iftex/ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
-)
-\Gm@cnth=\count356
-\Gm@cntv=\count357
-\c@Gm@tempcnt=\count358
-\Gm@bindingoffset=\dimen323
-\Gm@wd@mp=\dimen324
-\Gm@odd@mp=\dimen325
-\Gm@even@mp=\dimen326
-\Gm@layoutwidth=\dimen327
-\Gm@layoutheight=\dimen328
-\Gm@layouthoffset=\dimen329
-\Gm@layoutvoffset=\dimen330
-\Gm@dimlist=\toks47
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/geometry/geometry.cfg))
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/setspace/setspace.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count355
+\Gm@cntv=\count356
+\c@Gm@tempcnt=\count357
+\Gm@bindingoffset=\dimen321
+\Gm@wd@mp=\dimen322
+\Gm@odd@mp=\dimen323
+\Gm@even@mp=\dimen324
+\Gm@layoutwidth=\dimen325
+\Gm@layoutheight=\dimen326
+\Gm@layouthoffset=\dimen327
+\Gm@layoutvoffset=\dimen328
+\Gm@dimlist=\toks46
+
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/geometry/geometry.cfg)) (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/setspace/setspace.sty
 Package: setspace 2022/12/04 v6.7b set line spacing
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/tools/indentfirst.sty
+) (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/tools/indentfirst.sty
 Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/microtype/microtype.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/microtype/microtype.sty
 Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
-\MT@toks=\toks48
+\MT@toks=\toks47
 \MT@tempbox=\box72
-\MT@count=\count359
+\MT@count=\count358
 LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
 LaTeX Info: Redefining \leftprotrusion on input line 1085.
-\MT@prot@toks=\toks49
+\MT@prot@toks=\toks48
 LaTeX Info: Redefining \rightprotrusion on input line 1104.
 LaTeX Info: Redefining \textls on input line 1449.
-\MT@outer@kern=\dimen331
+\MT@outer@kern=\dimen329
 LaTeX Info: Redefining \microtypecontext on input line 2053.
 LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
-\MT@listname@count=\count360
+\MT@listname@count=\count359
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/microtype/microtype-luatex.
-def
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/microtype/microtype-lua
+tex.def
 File: microtype-luatex.def 2026/03/01 v3.2d Definitions specific to luatex (RS)
 
 Lua module: microtype 2026/03/01 v3.2d microtype module.
@@ -1065,112 +1036,130 @@ LaTeX Info: Redefining \lslig on input line 779.
 )
 Package microtype Info: Loading configuration file microtype.cfg.
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/microtype/microtype.cfg
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/microtype/microtype.cfg
 File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
 )
 LaTeX Info: Redefining \microtypesetup on input line 3065.
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/hyperref.sty
-Package: hyperref 2026-06-17 v7.01r Hypertext links for LaTeX
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/kvsetkeys/kvsetkeys.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/kvsetkeys/kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/kvdefinekeys/kvdefinekeys
-.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/kvdefinekeys/kvdefine
+keys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/pdfescape/pdfescape.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pdfescape/pdfescape.s
+ty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/hycolor/hycolor.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/pdftexcmds/pdftexcmds
+.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/infwarerr/infwarerr.s
+ty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+\pdftexcmds@toks=\toks49
+))
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/hycolor/hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/nameref.sty
-Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/nameref.sty
+Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/refcount/refcount.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/refcount/refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/gettitlestring/gettitlest
-ring.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/gettitlestring/gettit
+lestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/kvoptions/kvoptions.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/kvoptions/kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
-\c@section@level=\count361
+\c@section@level=\count360
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/stringenc/stringenc.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/stringenc/stringenc.s
+ty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 )
 )
-\@linkdim=\dimen332
-\Hy@linkcounter=\count362
-\Hy@pagecounter=\count363
-
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/pd1enc.def
-File: pd1enc.def 2026-06-17 v7.01r Hyperref: PDFDocEncoding definition (HO)
-)
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/intcalc/intcalc.sty
+\@linkdim=\dimen330
+\Hy@linkcounter=\count361
+\Hy@pagecounter=\count362
+ (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+) (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/intcalc/intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-\Hy@SavedSpaceFactor=\count364
-
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/puenc.def
-File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
+\Hy@SavedSpaceFactor=\count363
+ (C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/puenc.def
+File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
 )
-Package hyperref Info: Option `unicode' set `true' on input line 3164.
-Package hyperref Info: Option `colorlinks' set `true' on input line 4070.
-Package hyperref Info: Hyper figures OFF on input line 4199.
-Package hyperref Info: Link nesting OFF on input line 4204.
-Package hyperref Info: Hyper index ON on input line 4207.
-Package hyperref Info: Plain pages OFF on input line 4214.
-Package hyperref Info: Backreferencing OFF on input line 4219.
+Package hyperref Info: Option `unicode' set `true' on input line 3160.
+Package hyperref Info: Option `colorlinks' set `true' on input line 4066.
+Package hyperref Info: Hyper figures OFF on input line 4195.
+Package hyperref Info: Link nesting OFF on input line 4200.
+Package hyperref Info: Hyper index ON on input line 4203.
+Package hyperref Info: Plain pages OFF on input line 4210.
+Package hyperref Info: Backreferencing OFF on input line 4215.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
-Package hyperref Info: Bookmarks ON on input line 4466.
-\c@Hy@tempcnt=\count365
+Package hyperref Info: Bookmarks ON on input line 4462.
+\c@Hy@tempcnt=\count364
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
-LaTeX Info: Redefining \url on input line 4805.
-\XeTeXLinkMargin=\dimen333
+LaTeX Info: Redefining \url on input line 4801.
+\XeTeXLinkMargin=\dimen331
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/bitset/bitset.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/bitset/bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/bigintcalc/bigintcalc.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/bigintcalc/bigintcalc
+.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
-\Fld@menulength=\count366
-\Field@Width=\dimen334
-\Fld@charsize=\dimen335
-Package hyperref Info: Hyper figures OFF on input line 6091.
-Package hyperref Info: Link nesting OFF on input line 6096.
-Package hyperref Info: Hyper index ON on input line 6099.
-Package hyperref Info: backreferencing OFF on input line 6106.
-Package hyperref Info: Link coloring ON on input line 6109.
-Package hyperref Info: Link coloring with OCG OFF on input line 6116.
-Package hyperref Info: PDF/A mode OFF on input line 6121.
-\Hy@abspage=\count367
-\c@Item=\count368
-\c@Hfootnote=\count369
+\Fld@menulength=\count365
+\Field@Width=\dimen332
+\Fld@charsize=\dimen333
+Package hyperref Info: Hyper figures OFF on input line 6078.
+Package hyperref Info: Link nesting OFF on input line 6083.
+Package hyperref Info: Hyper index ON on input line 6086.
+Package hyperref Info: backreferencing OFF on input line 6093.
+Package hyperref Info: Link coloring ON on input line 6096.
+Package hyperref Info: Link coloring with OCG OFF on input line 6103.
+Package hyperref Info: PDF/A mode OFF on input line 6108.
+\Hy@abspage=\count366
+\c@Item=\count367
+\c@Hfootnote=\count368
 )
 Package hyperref Info: Driver (autodetected): hluatex.
- (C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/hluatex.def
-File: hluatex.def 2026-06-17 v7.01r Hyperref driver for luaTeX
-\Fld@listcount=\count370
-\c@bookmark@seq@number=\count371
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/rerunfilecheck/rerunfileche
-ck.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/hluatex.def
+File: hluatex.def 2025-07-12 v7.01o Hyperref driver for luaTeX
+\Fld@listcount=\count369
+\c@bookmark@seq@number=\count370
+
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/rerunfilecheck/rerunfil
+echeck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/generic/uniquecounter/uniquecount
-er.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/generic/uniquecounter/uniquec
+ounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
@@ -1178,14 +1167,14 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip63
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/enumitem/enumitem.sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/enumitem/enumitem.sty
 Package: enumitem 2025/02/06 v3.11 Customized lists
 \labelindent=\skip64
-\enit@outerparindent=\dimen336
+\enit@outerparindent=\dimen334
 \enit@toks=\toks50
 \enit@inbox=\box73
-\enit@count@id=\count372
-\enitdp@description=\count373
+\enit@count@id=\count371
+\enitdp@description=\count372
 )
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
@@ -1197,29 +1186,61 @@ Package babel Info: 'russian' activates 'russian' shorthands.
 (babel)             Reported on input line 9.
  (./chapters/chapter2.aux)
 (./chapters/chapter3.aux) (./chapters/chapter4.aux) (./chapters/chapter5.aux)
-(./chapters/chapter6.aux) (./chapters/chapter7.aux))
+(./chapters/chapter6.aux) (./chapters/chapter7.aux) (./chapters/chapter8.aux)
+(./chapters/chapter9.aux
+
+LaTeX Warning: Label `fig:sub1' multiply defined.
+
+
+LaTeX Warning: Label `sub@fig:sub1' multiply defined.
+
+
+LaTeX Warning: Label `fig:sub2' multiply defined.
+
+
+LaTeX Warning: Label `sub@fig:sub2' multiply defined.
+
+
+LaTeX Warning: Label `fig:main' multiply defined.
+
+
+LaTeX Warning: Label `fig:sub1' multiply defined.
+
+
+LaTeX Warning: Label `sub@fig:sub1' multiply defined.
+
+
+LaTeX Warning: Label `fig:sub2' multiply defined.
+
+
+LaTeX Warning: Label `sub@fig:sub2' multiply defined.
+
+
+LaTeX Warning: Label `fig:main' multiply defined.
+
+))
 \openout1 = Work.aux
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 98.
-LaTeX Font Info:    ... okay on input line 98.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
 
 Package fontspec Info: 
 (fontspec)             Adjusting the maths setup (use [no-math] to avoid
@@ -1227,86 +1248,88 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup6
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 98.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 98.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 98.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 98.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 98.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 98.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 98.
-LaTeX Font Info:    Redeclaring math accent \check on input line 98.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 98.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 98.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 98.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 98.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 98.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 97.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 97.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 97.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 97.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 97.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 97.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 97.
+LaTeX Font Info:    Redeclaring math accent \check on input line 97.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 97.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 97.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 97.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 97.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 97.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 98.
+(Font)              `operators' in the math version `normal' on input line 97.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 9
-8.
+7.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 98.
+(Font)              `operators' in the math version `bold' on input line 97.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/m/n on input line 
-98.
+97.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/m/n on 
-input line 98.
+input line 97.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
 (Font)                  OT1/cmr/m/it --> TU/TimesNewRoman(0)/m/it on input line
- 98.
+ 97.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/b/n on input line 
-98.
+97.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 98.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 97.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 98.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 97.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/b/n on 
-input line 98.
+input line 97.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 (Font)                  OT1/cmr/bx/it --> TU/TimesNewRoman(0)/b/it on input lin
-e 98.
+e 97.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 98.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 97.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 98.
-LaTeX Info: Redefining \th on input line 98.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 97.
+LaTeX Info: Redefining \th on input line 97.
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/context/base/mkii/supp-pdf.mkii
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/context/base/mkii/supp-pdf.mk
+ii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count374
-\scratchdimen=\dimen337
+\scratchcounter=\count373
+\scratchdimen=\dimen335
 \scratchbox=\box74
-\nofMPsegments=\count375
-\nofMParguments=\count376
+\nofMPsegments=\count374
+\nofMParguments=\count375
 \everyMPshowfont=\toks51
-\MPscratchCnt=\count377
-\MPscratchDim=\dimen338
-\MPnumerator=\count378
-\makeMPintoPDFobject=\count379
+\MPscratchCnt=\count376
+\MPscratchDim=\dimen336
+\MPnumerator=\count377
+\makeMPintoPDFobject=\count378
 \everyMPtoPDFconversion=\toks52
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/epstopdf-pkg/epstopdf-base.
-sty
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/epstopdf-pkg/epstopdf-b
+ase.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 85.
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/00miktex/epstopdf-sys.cfg
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/00miktex/epstopdf-sys.c
+fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
 Package pgfplots notification 'compat/show suggested version=true': document ha
@@ -1349,13 +1372,13 @@ Package caption Info: End \AtBeginDocument code.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 98.
-Package microtype Info: Applying patch `item' on input line 98.
-Package microtype Info: Applying patch `toc' on input line 98.
-Package microtype Info: Applying patch `eqnum' on input line 98.
-Package microtype Info: Applying patch `footnote' on input line 98.
-Package microtype Info: Applying patch `verbatim' on input line 98.
-LaTeX Info: Redefining \microtypesetup on input line 98.
+LaTeX Info: Redefining \microtypecontext on input line 97.
+Package microtype Info: Applying patch `item' on input line 97.
+Package microtype Info: Applying patch `toc' on input line 97.
+Package microtype Info: Applying patch `eqnum' on input line 97.
+Package microtype Info: Applying patch `footnote' on input line 97.
+Package microtype Info: Applying patch `verbatim' on input line 97.
+LaTeX Info: Redefining \microtypesetup on input line 97.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -1370,45 +1393,44 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `TimesNewRoman' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-Package hyperref Info: Link coloring ON on input line 98.
+Package hyperref Info: Link coloring ON on input line 97.
 (./Work.out) (./Work.out)
 \@outlinefile=\write4
 
 \openout4 = Work.out
-Package babel Info: Main language set to 'russian'.
 
 \openout2 = chapters/chapter1.aux
  (./chapters/chapter1.tex
 LaTeX Font Info:    Trying to load font information for U+msa on input line 17.
 
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/umsa.fd
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/microtype/mt-msa.cfg
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
 LaTeX Font Info:    Trying to load font information for U+msb on input line 17.
 
 
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/umsb.fd
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/microtype/mt-msb.cfg
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/microtype/mt-msb.cfg
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
-(C:/Users/1/AppData/Local/Programs/MiKTeX/tex/latex/microtype/mt-cmr.cfg
+(C:/Users/kolya/AppData/Local/Programs/MiKTeX/tex/latex/microtype/mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 ))
 [1
 
 
-{C:/Users/1/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+{C:/Users/kolya/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
 \openout2 = chapters/chapter2.aux
 
 (./chapters/chapter2.tex
-<pictures/Формулы_Френеля.png, id=61, 731.97466pt x 498.06075pt>
+<pictures/Формулы_Френеля.png, id=81, 731.97466pt x 498.06075pt>
 File: pictures/Формулы_Френеля.png Graphic file (type png)
 <use pictures/Формулы_Френеля.png>
 Package luatex.def Info: pictures/Формулы_Френеля.png  used on in
@@ -1438,7 +1460,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 
 
 ] [5] [6] [7]
-<pictures/p.png, id=94, 731.97466pt x 523.7166pt>
+<pictures/p.png, id=114, 731.97466pt x 523.7166pt>
 File: pictures/p.png Graphic file (type png)
 <use pictures/p.png>
 Package luatex.def Info: pictures/p.png  used on input line 358.
@@ -1463,7 +1485,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 
 
 ]
-Overfull \hbox (8.49475pt too wide) in paragraph at lines 84--85
+Overfull \hbox (9.45357pt too wide) in paragraph at lines 84--85
 []\TU/TimesNewRoman(0)/m/n/12 Здесь $\OML/cmm/m/it/12 a[][]b[]$ \TU/TimesN
 ewRoman(0)/m/n/12 - про-ек-ции ам-пли-туд на ось $\OML/cmm
 /m/it/12 y$\TU/TimesNewRoman(0)/m/n/12 , на-прав-лен-ной на на
@@ -1472,18 +1494,18 @@ ewRoman(0)/m/n/12 - про-ек-ции ам-пли-туд на ось $\OML/cmm
  []
 
 [10]
-<pictures/lambda_normal.png, id=109, 866.39685pt x 400.49625pt>
+<pictures/lambda_normal.png, id=129, 866.39685pt x 400.49625pt>
 File: pictures/lambda_normal.png Graphic file (type png)
 <use pictures/lambda_normal.png>
 Package luatex.def Info: pictures/lambda_normal.png  used on input line 140.
 (luatex.def)             Requested size: 455.24411pt x 210.4409pt.
  [11<./pictures/lambda_normal.png>]
-<pictures/k_z.png, id=117, 850.1361pt x 913.85416pt>
+<pictures/k_z.png, id=137, 850.1361pt x 913.85416pt>
 File: pictures/k_z.png Graphic file (type png)
 <use pictures/k_z.png>
 Package luatex.def Info: pictures/k_z.png  used on input line 157.
 (luatex.def)             Requested size: 455.24411pt x 489.36034pt.
-<pictures/lambda_not_normal.png, id=118, 868.6854pt x 912.7701pt>
+<pictures/lambda_not_normal.png, id=138, 868.6854pt x 912.7701pt>
 File: pictures/lambda_not_normal.png Graphic file (type png)
 <use pictures/lambda_not_normal.png>
 Package luatex.def Info: pictures/lambda_not_normal.png  used on input line 165
@@ -1493,7 +1515,7 @@ Package luatex.def Info: pictures/lambda_not_normal.png  used on input line 165
 \openout2 = chapters/chapter5.aux
  (./chapt
 ers/chapter5.tex
-<pictures/lambda_metal.png, id=135, 861.09705pt x 912.7701pt>
+<pictures/lambda_metal.png, id=155, 861.09705pt x 912.7701pt>
 File: pictures/lambda_metal.png Graphic file (type png)
 <use pictures/lambda_metal.png>
 Package luatex.def Info: pictures/lambda_metal.png  used on input line 10.
@@ -1526,7 +1548,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 
 
 ]
-<pictures/Circ_pol.jpg, id=148, 498.1812pt x 635.0124pt>
+<pictures/Circ_pol.jpg, id=168, 498.1812pt x 635.0124pt>
 File: pictures/Circ_pol.jpg Graphic file (type jpg)
 <use pictures/Circ_pol.jpg>
 Package luatex.def Info: pictures/Circ_pol.jpg  used on input line 107.
@@ -1539,56 +1561,164 @@ Missing character: There is no г (U+0433) in font cmmi12!
 Missing character: There is no д (U+0434) in font cmmi12!
 Missing character: There is no д (U+0434) in font cmmi12!
 Missing character: There is no е (U+0435) in font cmmi12!
-<pictures/circ.png, id=154, 914.33595pt x 923.00835pt>
+<pictures/circ.png, id=174, 914.81775pt x 934.08975pt>
 File: pictures/circ.png Graphic file (type png)
 <use pictures/circ.png>
 Package luatex.def Info: pictures/circ.png  used on input line 91.
-(luatex.def)             Requested size: 455.24411pt x 459.55945pt.
+(luatex.def)             Requested size: 455.24411pt x 464.8345pt.
 [18
 
 
 
-] [19<./pictures/circ.png>] (./Work.aux (./chapters/chapter1.aux)
-(./chapters/chapter2.aux) (./chapters/chapter3.aux) (./chapters/chapter4.aux)
-(./chapters/chapter5.aux) (./chapters/chapter6.aux) (./chapters/chapter7.aux))
+]) [19<./pictures/circ.png>]
+\openout2 = chapters/chapter8.aux
+ (./chapters/chapter8.tex
+<pictures/resonator.png, id=185, 496.85625pt x 451.6875pt>
+File: pictures/resonator.png Graphic file (type png)
+<use pictures/resonator.png>
+Package luatex.def Info: pictures/resonator.png  used on input line 5.
+(luatex.def)             Requested size: 227.62206pt x 206.93103pt.
+ [20
+
+
+
+<./pictures/resonator.png>] [21] [22]
+<pictures/CMT_1_1_real.png, id=202, 756.54645pt x 522.5121pt>
+File: pictures/CMT_1_1_real.png Graphic file (type png)
+<use pictures/CMT_1_1_real.png>
+Package luatex.def Info: pictures/CMT_1_1_real.png  used on input line 180.
+(luatex.def)             Requested size: 218.51521pt x 150.91869pt.
+<pictures/CMT_1_1_complex.png, id=203, 752.45116pt x 531.6663pt>
+File: pictures/CMT_1_1_complex.png Graphic file (type png)
+<use pictures/CMT_1_1_complex.png>
+Package luatex.def Info: pictures/CMT_1_1_complex.png  used on input line 185.
+(luatex.def)             Requested size: 218.51521pt x 154.39832pt.
+ [23<./pictures/CMT_1_1_real.png><./pictures/CMT_1_1_complex.png>]
+<pictures/CMT_1_2_real.png, id=211, 756.1851pt x 522.5121pt>
+File: pictures/CMT_1_2_real.png Graphic file (type png)
+<use pictures/CMT_1_2_real.png>
+Package luatex.def Info: pictures/CMT_1_2_real.png  used on input line 237.
+(luatex.def)             Requested size: 218.51521pt x 150.99043pt.
+<pictures/CMT_1_2_complex.png, id=212, 752.45116pt x 522.5121pt>
+File: pictures/CMT_1_2_complex.png Graphic file (type png)
+<use pictures/CMT_1_2_complex.png>
+Package luatex.def Info: pictures/CMT_1_2_complex.png  used on input line 242.
+(luatex.def)             Requested size: 218.51521pt x 151.73988pt.
+ [24<./pictures/CMT_1_2_real.png><./pictures/CMT_1_2_complex.png>]
+<pictures/CMT_t_c_diff.png, id=220, 1715.32845pt x 823.1553pt>
+File: pictures/CMT_t_c_diff.png Graphic file (type png)
+<use pictures/CMT_t_c_diff.png>
+Package luatex.def Info: pictures/CMT_t_c_diff.png  used on input line 305.
+(luatex.def)             Requested size: 455.24411pt x 218.46169pt.
+
+[25<./pictures/CMT_t_c_diff.png>]
+<pictures/CMT_2_2_real.png, id=227, 756.1851pt x 519.8622pt>
+File: pictures/CMT_2_2_real.png Graphic file (type png)
+<use pictures/CMT_2_2_real.png>
+Package luatex.def Info: pictures/CMT_2_2_real.png  used on input line 367.
+(luatex.def)             Requested size: 218.51521pt x 150.2247pt.
+<pictures/CMT_2_2_complex.png, id=228, 766.062pt x 531.6663pt>
+File: pictures/CMT_2_2_complex.png Graphic file (type png)
+<use pictures/CMT_2_2_complex.png>
+Package luatex.def Info: pictures/CMT_2_2_complex.png  used on input line 372.
+(luatex.def)             Requested size: 218.51521pt x 151.65627pt.
+) [26<./pictures/CMT_2_2_real.png><./pictures/CMT_2_2_complex.png>]
+\openout2 = chapters/chapter9.aux
+ (./chapters
+/chapter9.tex
+<pictures/Хиральные_молекулы.png, id=236, 862.72313pt x 587.94
+656pt>
+File: pictures/Хиральные_молекулы.png Graphic file (type png)
+<use pictures/Хиральные_молекулы.png>
+Package luatex.def Info: pictures/Хиральные_молекулы.png  used
+ on input line 17.
+(luatex.def)             Requested size: 218.51521pt x 148.91512pt.
+<pictures/Круговая_вонла.jpg, id=237, 466.74374pt x 273.27094pt>
+File: pictures/Круговая_вонла.jpg Graphic file (type jpg)
+<use pictures/Круговая_вонла.jpg>
+Package luatex.def Info: pictures/Круговая_вонла.jpg  used on inpu
+t line 23.
+(luatex.def)             Requested size: 227.62206pt x 133.27011pt.
+<pictures/Хиральное_зеркало.png, id=238, 781.41937pt x 446.4178
+2pt>
+File: pictures/Хиральное_зеркало.png Graphic file (type png)
+<use pictures/Хиральное_зеркало.png>
+Package luatex.def Info: pictures/Хиральное_зеркало.png  used o
+n input line 40.
+(luatex.def)             Requested size: 227.62206pt x 130.03685pt.
+ [27
+
+
+
+<./pictures/Хиральные_молекулы.png><./pictures/Кругова
+я_вонла.jpg><./pictures/Хиральное_зеркало.png>]
+<pictures/RH_excitation.png, id=247, 762.2076pt x 544.9158pt>
+File: pictures/RH_excitation.png Graphic file (type png)
+<use pictures/RH_excitation.png>
+Package luatex.def Info: pictures/RH_excitation.png  used on input line 61.
+(luatex.def)             Requested size: 223.07211pt x 159.47661pt.
+<pictures/LH_excitation.png, id=248, 762.2076pt x 544.9158pt>
+File: pictures/LH_excitation.png Graphic file (type png)
+<use pictures/LH_excitation.png>
+Package luatex.def Info: pictures/LH_excitation.png  used on input line 67.
+(luatex.def)             Requested size: 223.07211pt x 159.47661pt.
+<pictures/CMT_RH.png, id=249, 762.2076pt x 544.79535pt>
+File: pictures/CMT_RH.png Graphic file (type png)
+<use pictures/CMT_RH.png>
+Package luatex.def Info: pictures/CMT_RH.png  used on input line 88.
+(luatex.def)             Requested size: 223.07211pt x 159.44136pt.
+<pictures/CMT_LH.png, id=250, 762.2076pt x 544.79535pt>
+File: pictures/CMT_LH.png Graphic file (type png)
+<use pictures/CMT_LH.png>
+Package luatex.def Info: pictures/CMT_LH.png  used on input line 94.
+(luatex.def)             Requested size: 223.07211pt x 159.44136pt.
+) [28<./pictures/RH_excitation.png><./pictures/LH_excitation.png><./pictures/CMT
+_RH.png><./pictures/CMT_LH.png>]
+(./Work.aux (./chapters/chapter1.aux) (./chapters/chapter2.aux)
+(./chapters/chapter3.aux) (./chapters/chapter4.aux) (./chapters/chapter5.aux)
+(./chapters/chapter6.aux) (./chapters/chapter7.aux) (./chapters/chapter8.aux)
+(./chapters/chapter9.aux))
  ***********
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-06-18>
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
  ***********
+
+
+LaTeX Warning: There were multiply-defined labels.
+
 Package rerunfilecheck Info: File `Work.out' has not changed.
-(rerunfilecheck)             Checksum: ECEB08C6644F6DB88D95096E01F034EA;2513.
-))
-(\end occurred when \iftrue on line 106 was incomplete)
-(\end occurred when \if on line 106 was incomplete)
-(\end occurred when \if on line 106 was incomplete)
+(rerunfilecheck)             Checksum: C1B3CA509A67DA38E208F9E804E0C4F0;3220.
+)
 
 Here is how much of LuaTeX's memory you used:
- 42314 strings out of 475704
- 125236,1977958 words of node,token memory allocated
- 1067 words of node memory still in use:
-   7 hlist, 2 vlist, 2 rule, 5 glue, 4 kern, 1 glyph, 181 attribute, 58 glue_spe
-c, 91 attribute_list, 2 write nodes
-   avail lists: 1:5,2:5129,3:2175,4:326,5:577,6:36,7:3813,8:63,9:1097,10:19,11:4
-52
- 63906 multiletter control sequences out of 65536+600000
- 90 fonts using 20874863 bytes
- 84i,9n,100p,1229b,905s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/WINDOWS/Fonts/times.ttf><C:/WINDOWS/Fonts/timesbd.ttf><C:/Users/1/AppData/Lo
-cal/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/1/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/1/Ap
-pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/1
-/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/User
-s/1/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:
-/Users/1/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb>
-<C:/Users/1/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pf
-b><C:/Users/1/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.
-pfb><C:/Users/1/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cms
-y10.pfb><C:/Users/1/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
-/cmsy6.pfb><C:/Users/1/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
-/cm/cmsy8.pfb>
-Output written on Work.pdf (19 pages, 7041295 bytes).
+ 41681 strings out of 476081
+ 125236,1648299 words of node,token memory allocated
+ 1307 words of node memory still in use:
+   7 hlist, 2 vlist, 2 rule, 5 glue, 4 kern, 1 glyph, 258 attribute, 58 glue_spe
+c, 131 attribute_list, 4 write nodes
+   avail lists: 1:2,2:5015,3:2173,4:326,5:281,6:44,7:3819,8:66,9:1097,10:18,11:4
+86
+ 62820 multiletter control sequences out of 65536+600000
+ 90 fonts using 14414063 bytes
+ 84i,9n,100p,1243b,905s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/kolya/AppData/Local/Microsoft/Windows/Fonts/timesnewromanpsmt.ttf><C:/
+WINDOWS/Fonts/timesbd.ttf><C:/Users/kolya/AppData/Local/Programs/MiKTeX/fonts/ty
+pe1/public/amsfonts/cm/cmex10.pfb><C:/Users/kolya/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/kolya/AppData/Local/Programs
+/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/kolya/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/kolya/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Users/kolya
+/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/User
+s/kolya/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C
+:/Users/kolya/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.
+pfb><C:/Users/kolya/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
+/cmsy10.pfb><C:/Users/kolya/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmsy6.pfb><C:/Users/kolya/AppData/Local/Programs/MiKTeX/fonts/type1/pub
+lic/amsfonts/cm/cmsy8.pfb><C:/Users/kolya/AppData/Local/Programs/MiKTeX/fonts/ty
+pe1/public/amsfonts/symbols/msbm10.pfb>
+Output written on Work.pdf (28 pages, 14647882 bytes).
 
-PDF statistics: 228 PDF objects out of 1000 (max. 8388607)
- 42 named destinations out of 1000 (max. 1048576)
- 101 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 317 PDF objects out of 1000 (max. 8388607)
+ 65 named destinations out of 1000 (max. 1048576)
+ 141 words of extra memory for PDF output out of 10000 (max. 100000000)
 
