@@ -13,7 +13,12 @@ CMT, или теория связанных мод - это феноменоло
 которые описывают динамику резонансых амплитуд внутри такой
 системы, выглядят следующим образом:
 
-\[i\dfrac{d\vec{a}}{dt} = \Omega\vec{a} \]
+
+\begin{equation}
+    i\dfrac{d\vec{a}}{dt} = \Omega\vec{a}
+    \label{CMT-eq_1}
+\end{equation}
+
 Здесь $\Omega$ - матрица $n \times n $, которая характеризует
 резонансные частоты системы и связь между модами. Ампитудный вектор
 \[
@@ -91,13 +96,16 @@ $i$-ый собственный вектор - это столбец с един
 падающие волны могут взаимодействовать с резонатором. Для такой
 системы динамические уравнения выглядят следующим образом:
 
-\[
-\dfrac{d\vec{a}}{dt} = -i\mathbb{H}\vec{a} + 
-\mathrm{K}^{\mathrm{T}}\vec{s_+}
-\]
-\[
-\vec{s}_- = \mathrm{C}\vec{s}_+ + \mathrm{D}\vec{a}
-\]
+\begin{equation}
+    \begin{aligned}
+        \dfrac{d\vec{a}}{dt} &= -i\mathbb{H}\vec{a} + 
+        \mathrm{K}^{\mathrm{T}}\vec{s_+} \\
+        \vec{s}_- &= \mathrm{C}\vec{s}_+ + \mathrm{D}\vec{a}
+    \end{aligned}
+    \label{CMT_eqs_2}
+\end{equation}
+
+
 Здесь $\mathrm{K}$ и $\mathrm{D}$ - матрицы $m \times n$, здесь $C$ - матрица
 $m \times m$; матрица $\mathbb{H} = \Omega - i\Gamma$ называется гамильтонианом,
 матрица $\Gamma$ отвечает за затухание мод и является антиэрмитовой.
@@ -129,23 +137,29 @@ $m \times m$; матрица $\mathbb{H} = \Omega - i\Gamma$ называетс�
 в ней сохраняется энергия (она не уходит в фонноные колебания
 решетки). Из этого следуют, что матрицы $\mathrm{K}$, $\mathrm{D}$ и $\Gamma$ не
 являются независимыми, а связаны следующим образом:
-\begin{gather*}
-\mathrm{D}^{\dagger}\mathrm{D} = 2 \Gamma \\
-\mathrm{K} = \mathrm{D} \\
-\mathrm{C}\mathrm{D}^* = - \mathrm{D}
-\end{gather*}
 
+\begin{equation}
+    \begin{aligned}
+        \mathrm{D}^{\dagger}\mathrm{D} &= 2 \Gamma \\
+        \mathrm{K} &= \mathrm{D} \\
+        \mathrm{C}\mathrm{D}^* &= - \mathrm{D}
+    \end{aligned}
+    \label{relation}
+\end{equation}
 
 Тогда мы получим следующее выражение для гамильтониана и 
 для матрицы рассеяния:
 
-\[
-\mathbb{H} = \Omega - \dfrac{i}{2}\mathrm{D}^{\dagger}\mathrm{D}
-\]
-\[
-\mathrm{S}  = \mathrm{C} + \mathrm{D}[i(\mathbb{H} - 
-\omega \mathrm{I})]^{-1}\mathrm{D}^{\mathrm{T}}
-\]
+\begin{equation}
+    \mathbb{H} = \Omega - \dfrac{i}{2}\mathrm{D}^{\dagger}\mathrm{D}
+    \label{Hamiltonian}
+\end{equation}
+
+\begin{equation}
+    \mathrm{S}  = \mathrm{C} + \mathrm{D}[i(\mathbb{H} - 
+    \omega \mathrm{I})]^{-1}\mathrm{D}^{\mathrm{T}}
+    \label{Scattering}
+\end{equation}
 
 Отметим, что вследствие закона сохранения энергии матрицы $\mathrm{S}$
 и $\mathrm{C}$ должны быть унитарными.
@@ -407,3 +421,5 @@ i\Gamma
     0 & \gamma
 \end{pmatrix}
 \]
+
+Из формулы \eqref{CMT_eqs_2} следует, что ...

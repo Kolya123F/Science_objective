@@ -98,3 +98,190 @@ $\lambda = 800 \text{ нм}$ зеркало обладает желаемым с
     \caption{Преобразование хиральных волн при нормальном падении на хиральное зеркало}
     \label{fig:main}
 \end{figure}
+
+Распишем теперь подробно, как строится CMT-модель для такого зеркала.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.4\linewidth]{pictures/Chiral_mirror.png}
+	\caption{Хиральное зеркало}
+\end{figure}
+
+\begin{equation}
+    \begin{pmatrix}
+        b_R \\
+        b_L \\
+        b'_R \\
+        b'_L
+    \end{pmatrix}
+    =
+    \begin{pmatrix}
+        r_{RR} & r_{RL} & t'_{RR} & t'_{RL} \\
+        r_{LR} & r_{LL} & t'_{LR} & t'_{LL} \\
+        t_{RR} & t_{RL} & r'_{RR} & r'_{RL} \\
+        t_{LR} & t_{LL} & r'_{LR} & r'_{LL}
+    \end{pmatrix}
+    \begin{pmatrix}
+        a_R \\
+        a_L \\
+        a'_R \\
+        a'_L
+    \end{pmatrix}
+    \label{scattering-matrix}
+\end{equation}
+
+Взаимность Лоренца нам дает следующие соотношения:
+
+\begin{equation}
+\begin{aligned}
+    r_{RL} &= r_{LR},   & r'_{RL} &= r'_{LR}, & t_{RR} &= t'_{RR}, \\
+    t_{LL} &= t'_{LL},  & t_{RL}  &= t'_{LR}, & t_{LR} &= t'_{RL}.
+\end{aligned}
+\label{lorentz-reciprocity}
+\end{equation}
+
+Из зеркальной симметрии относительно плоскости $xy$ получаем следующие соотношения:
+
+\begin{equation}
+\begin{aligned}
+    r_{RL} &= r'_{LR}, & r_{LR} &= r'_{RL}, & r_{RR} &= r'_{LL}, \\
+    r_{LL} &= r'_{RR}, & t_{RR} &= t'_{LL}, & t_{LL} &= t'_{RR}.
+\end{aligned}
+\label{mirror-symmetry}
+\end{equation}
+
+Наша цель - построить такую CMT-модель, которая удовлетворяла бы следующим условиям:
+\begin{equation}
+\begin{aligned}
+    r_{RL} = r_{LR} = r'_{RL} = r'_{LR} &= 0, \\
+    r_{LL} = r'_{RR} &= 0, \\
+    \lvert r_{RR}\rvert = \lvert r'_{LL}\rvert &= 1, \\
+    t_{RR} = t'_{RR} = t_{LL} = t'_{LL} &= 0, \\
+    t_{LR} = t'_{RL} &= 0, \\
+    \lvert t_{RL}\rvert = \lvert t'_{LR}\rvert &= 1.
+\end{aligned}
+\label{necessary_conditions}
+\end{equation}
+
+\begin{equation}
+    C =
+    \begin{pmatrix}
+        0    & \rho & \tau & 0    \\
+        \rho & 0    & 0    & \tau \\
+        \tau & 0    & 0    & \rho \\
+        0    & \tau & \rho & 0
+    \end{pmatrix},
+    \qquad
+    \rho = i e^{i\alpha}\sin\beta,
+    \qquad
+    \tau = e^{i\alpha}\cos\beta.
+    \label{cmt-nonres}
+\end{equation}
+
+\begin{equation}
+    D =
+    \begin{pmatrix}
+        d_{1R} &  d_{2R} \\
+        d_{1L} &  d_{2L} \\
+        d_{1L} & -d_{2L} \\
+        d_{1R} & -d_{2R}
+    \end{pmatrix}.
+    \label{cmt-coupling}
+\end{equation}
+
+\begin{equation}
+    \begin{aligned}
+    d_{1R} &= i\sqrt{\frac{\gamma_1}{2}}\,
+        e^{i(\alpha+\beta)/2-i\theta_1}, &
+    d_{1L} &= i\sqrt{\frac{\gamma_1}{2}}\,
+        e^{i(\alpha+\beta)/2+i\theta_1}, \\
+    d_{2R} &= \sqrt{\frac{\gamma_2}{2}}\,
+        e^{i(\alpha-\beta)/2-i\theta_2}, &
+    d_{2L} &= \sqrt{\frac{\gamma_2}{2}}\,
+        e^{i(\alpha-\beta)/2+i\theta_2}.    
+    \end{aligned}
+    \label{D_element}
+\end{equation}
+
+\begin{equation}
+    \Gamma =
+    \begin{pmatrix}
+        \gamma_1 & 0 \\
+        0 & \gamma_2
+    \end{pmatrix}
+    = \frac{1}{2} D^\dagger D,
+    \qquad
+    \Omega =
+    \begin{pmatrix}
+        \omega_1 & 0 \\
+        0 & \omega_2
+    \end{pmatrix}.
+    \label{cmt-decay}
+\end{equation}
+
+\begin{equation}
+    S = C - D(i\Omega-\Gamma)^{-1}D^{\mathsf T}.
+    \label{cmt-scattering}
+\end{equation}
+
+\begin{equation}
+    F_j(\omega) =
+    \frac{\gamma_j}{i(\omega-\omega_j)-\gamma_j},
+    \qquad j=1,2.
+\end{equation}
+
+\begin{equation}
+    \begin{aligned}
+    r_{RL} = r_{LR} = r'_{RL} = r'_{LR}
+        &= i e^{i\alpha}\sin\beta + \frac{e^{i\alpha}}{2}
+        \left(e^{i\beta}F_1 - e^{-i\beta}F_2\right), \\
+    r_{LL} = r'_{RR}
+        &= \frac{e^{i\alpha}}{2}
+        \left(e^{i\beta+2i\theta_1}F_1
+        - e^{-i\beta+2i\theta_2}F_2\right), \\
+    r_{RR} = r'_{LL}
+        &= \frac{e^{i\alpha}}{2}
+        \left(e^{i\beta-2i\theta_1}F_1
+        - e^{-i\beta-2i\theta_2}F_2\right), \\
+    t_{RR} = t'_{RR} = t_{LL} = t'_{LL}
+        &= e^{i\alpha}\cos\beta + \frac{e^{i\alpha}}{2}
+        \left(e^{i\beta}F_1 + e^{-i\beta}F_2\right), \\
+    t_{RL} = t'_{LR}
+        &= \frac{e^{i\alpha}}{2}
+        \left(e^{i\beta-2i\theta_1}F_1
+        + e^{-i\beta-2i\theta_2}F_2\right), \\
+    t_{LR} = t'_{RL}
+        &= \frac{e^{i\alpha}}{2}
+        \left(e^{i\beta+2i\theta_1}F_1
+        + e^{-i\beta+2i\theta_2}F_2\right).       
+    \end{aligned}
+    \label{S_element}
+\end{equation}
+
+Условия \eqref{necessary_conditions} для мод с одинаковыми резонансными частотами выполняются тогда
+и только тогда, когда:
+
+\begin{equation}
+    \beta = \theta_2 - \theta_1 = \pm \dfrac{\pi}{4}
+\end{equation}
+
+Мы приходим к выводу, что для достижения хиральности зеркала необходимо создавать изотропный фон
+с равными коэффициентами отражения и пропускания $\lvert \rho \rvert ^ 2 = \lvert \tau \rvert ^ 2 = 1/2$
+в сочетании парой собственных ортогональных состояний, имеющих одинаковые частоты и отличающихся по фазе на
+$\pi/4$
+
+
+Для аппроксимации графиков, полученных численными методами, оптимальными значениями параметров модели
+будут следующими
+\begin{align}
+    Q_j &= \frac{\omega_j}{2\gamma_j},
+    \qquad j=1,2,
+    \label{quality-factor} \\
+    Q_1 &= 13{,}5, \qquad Q_2 = 43{,}3.
+    \label{quality-factor-values} \\
+    \lambda_1 &= \lambda_2 = 799{,}1\,\mathrm{nm}, \\
+    \alpha &= 3{.}40 {рад},
+    & \beta &= -\frac{\pi}{4}, \\
+    \theta_1 &= \frac{\pi}{4},
+    & \theta_2 &= 0.
+\end{align}
